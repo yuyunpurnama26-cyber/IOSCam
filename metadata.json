@@ -1,0 +1,9 @@
+{
+  "name": "IOSCam",
+  "description": "Minimalist iOS-style camera app with true pre-capture Live Photos, stabilized FHD video and cinematic modes, custom LUT color grading, Pro manual controls, and an integrated Live Photo gallery.",
+  "requestFramePermissions": [
+    "CAMERA",
+    "RECORD_AUDIO"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
